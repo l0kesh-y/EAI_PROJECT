@@ -1,0 +1,7 @@
+|--- employment_years <= 7.00
+|   |--- employment_years <= 5.00
+|   |   |--- class: 1
+|   |--- employment_years >  5.00
+|   |   |--- class: 0
+|--- employment_years >  7.00
+|   |--- class: 1
